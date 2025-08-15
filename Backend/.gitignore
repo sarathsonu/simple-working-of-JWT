@@ -1,0 +1,27 @@
+# Node.js
+node_modules/
+dist/
+build/
+.env
+.env.*
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.eslintcache
+.nyc_output/
+coverage/
+.DS_Store
+*.log
+*.pid
+*.seed
+*.pid.lock
+
+# Editor/IDE specific files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS generated files
+.DS_Store
+Thumbs.db
